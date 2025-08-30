@@ -18,6 +18,8 @@ The ROI (Region of Interest) can be drawn interactively on the video feed, saved
 ---
 
 ## 🖥️ Demo
+![WhatsApp Image 2025-08-30 at 10 13 02_55759562](https://github.com/user-attachments/assets/0359c09d-f964-480c-9e42-d937829ddf8e)
+
 - The program opens your **webcam feed**.
 - Use your mouse to define a polygonal restricted area.
 - Detected people inside the ROI are shown in **red**, others in **green**.
